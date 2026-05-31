@@ -1,7 +1,7 @@
 # Hardware & Wiring (Bhondu companion)
 
 Minimal BOM
-- ESP32 dev board (ESP32-WROOM; prefer ESP32-S2/S3 if you need native USB HID)
+- ESP32 dev board (ESP32-WROOM-32 WiFi; prefer ESP32-S2/S3 if you need native USB HID)
 - SPI LCD: ST7789 or GC9A01 (round)
 - 4x tactile buttons or 1x rotary encoder
 - Optional: microSD card breakout (for storing images)
